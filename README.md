@@ -18,7 +18,7 @@ Minecraft のクライアントmod（軽量化・影mod・便利mod）を **pack
                                         起動時に自動同期  ▼
                                           ┌───────────────────────────┐
                                           │ Prism Launcher             │
-                                          │  ├ instance okaka (26.3)   │← packwiz-installer
+                                          │  ├ instance okaka (26.4.1) │← packwiz-installer
                                           │  └ instance yutori (26.2)  │← packwiz-installer
                                           └───────────────────────────┘
 ```
@@ -127,17 +127,20 @@ Minecraftクライアントmodを管理している（packs/<server>/ が遊ぶ�
 
 | サーバ | MCバージョン | 備考 |
 | --- | --- | --- |
-| okaka | 26.3 | 2026-12-05 に 26.2 から移行（旧構成はタグ `okaka/26.2`） |
+| okaka | 26.4.1 | 2026-12-20 に 26.3 から移行（旧構成はタグ `okaka/26.3`） |
 | yutori | 26.2 | |
 
-### okaka / yutori の対応状況（2026-12-05 時点、okaka: MC 26.3 / yutori: MC 26.2）
+### okaka / yutori の対応状況（okaka: 2026-12-20 時点 MC 26.4.1 / yutori: 2026-12-05 時点 MC 26.2）
 
-| カテゴリ | mod | okaka (26.3) | yutori (26.2) |
+| カテゴリ | mod | okaka (26.4.1) | yutori (26.2) |
 | --- | --- | --- | --- |
-| 軽量化 | Sodium / Lithium / EntityCulling / Dynamic FPS / FerriteCore / ImmediatelyFast | ✓ | ✓ |
+| 軽量化 | Sodium / Lithium / EntityCulling / Dynamic FPS / ImmediatelyFast | ✓ | ✓ |
+| 軽量化 | FerriteCore | 未対応（26.4 までは対応。移行時に DROPPED、対応後に自動復帰） | ✓ |
 | 軽量化 | ModernFix | 未対応（カタログ登録済み、対応後に自動追加） | 未対応 |
 | 影mod | Iris / Complementary Reimagined | ✓ | ✓ |
-| 便利mod | ModMenu / AppleSkin / Xaero's Minimap / Xaero's World Map / Jade / Mouse Tweaks / ShulkerBoxTooltip / Zoomify | ✓ | ✓ |
+| 便利mod | AppleSkin / Xaero's Minimap / Xaero's World Map / Jade / Mouse Tweaks | ✓ | ✓ |
+| 便利mod | ModMenu | ✓（26.4.1 向けは beta 版のみ: 22.0.0-rc.3） | ✓ |
+| 便利mod | ShulkerBoxTooltip / Zoomify | 未対応（移行時に DROPPED、対応後に自動復帰。Zoomify の依存 YACL も未対応） | ✓ |
 | 便利mod | EMI | 未対応（カタログ登録済み、対応後に自動追加） | 未対応 |
 
 ## private運用にしたい場合
