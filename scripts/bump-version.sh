@@ -60,6 +60,27 @@ fi
 packwiz migrate minecraft "$NEW_VER"
 packwiz migrate loader latest
 
+# 導入済みバージョンが Modrinth 上で MC $NEW_VER 対応と宣言されているかを返す。
+# packwiz update は対応版が無くても「already up to date」で正常終了し、旧MC向けの
+# jar がパックに残ってしまうため、終了コードだけでは未対応を検出できない
+# （例: 26.3 -> 26.4.1 で zoomify / yacl が残り、起動時に依存エラーになる構成が通った）。
+# 判定できない場合（Modrinth 以外の mod / jq 無し / API 未到達）は対応扱いにする
+supports_new_ver() {
+  local vid json
+  command -v jq >/dev/null 2>&1 || return 0
+  vid="$(tr -d '\r' <"$1" | sed -n 's/^version = "\(.*\)"$/\1/p')"
+  [ -n "$vid" ] || return 0
+  json="$(curl -sSf --max-time 30 "https://api.modrinth.com/v2/version/$vid" </dev/null)" || {
+    echo "WARN: Modrinth API に到達できないため $(basename "$1" .pw.toml) の対応確認をスキップします" >&2
+    return 0
+  }
+  [ "$(jq -r --arg v "$NEW_VER" 'if (.game_versions | index($v)) then "yes" else "no" end' <<<"$json" | tr -d '\r')" != "no" ]
+}
+
+if ! command -v jq >/dev/null 2>&1; then
+  echo "WARN: jq が無いため、未対応modの検出（DROP）が不完全になります（apt/brew install jq で導入推奨）" >&2
+fi
+
 # 各modを新MCバージョン向けに再解決する。対応版が無いmodはいったん外す
 # （catalog には残るので、mod側が対応した後の sync / 週次Actions で自動復帰する）
 dropped=""
@@ -68,7 +89,7 @@ for f in mods/*.pw.toml; do
   name="$(basename "$f" .pw.toml)"
   echo ""
   echo "==> update: $name"
-  if ! packwiz update "$name" -y </dev/null; then
+  if ! packwiz update "$name" -y </dev/null || ! supports_new_ver "$f"; then
     echo "DROP: $name は MC $NEW_VER 対応版が見つからないため外します"
     packwiz remove "$name" </dev/null || true
     dropped="$dropped $name"
