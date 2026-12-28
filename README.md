@@ -140,6 +140,7 @@ Minecraftクライアントmodを管理している（packs/<server>/ が遊ぶ�
 | 便利mod | AppleSkin / Xaero's Minimap / Xaero's World Map / Jade / Mouse Tweaks / ShulkerBoxTooltip / Zoomify | ✓ | ✓ |
 | 便利mod | ModMenu | ✓（26.4.1 向けは beta 版のみ: 22.0.0-rc.3） | ✓ |
 | 便利mod | EMI | 未対応（カタログ登録済み、対応後に自動追加） | 未対応 |
+| 便利mod | Litematica（依存: MaLiLib） | ✓ | ✓ |
 
 ## private運用にしたい場合
 

@@ -50,8 +50,18 @@ hash = "f3fc83957ab90eb829f9a15e7399a17f98842e03507bde78b0e0ef1daf5866fa"
 metafile = true
 
 [[files]]
+file = "mods/litematica.pw.toml"
+hash = "e45bec9a3ef04d5ac6e655969edc263af118c3def55a73c8d1755bea95ce3a35"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 hash = "4906072aba45ef0bacdba28be961e73bbcbd4fc66b28365f548e70a998fbeaa1"
+metafile = true
+
+[[files]]
+file = "mods/malilib.pw.toml"
+hash = "be7c7734049b82a942342c6e513cb828e9ffc61fcb3425ebea14229cb1fddd68"
 metafile = true
 
 [[files]]

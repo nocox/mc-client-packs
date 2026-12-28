@@ -33,3 +33,4 @@ jade                # 視線の先のブロック/エンティティ情報を表
 mouse-tweaks        # インベントリのドラッグ・スクロール操作改善
 shulkerboxtooltip   # シュルカーボックスの中身をツールチップで確認
 zoomify             # ズーム（OptiFine の C キー相当）。依存の yacl は自動で入る
+litematica          # 設計図（schematic）のホログラム表示・建築補助。依存の malilib は自動で入る
