@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = ".sync-skipped.txt"
-hash = "6b5910bf0be3a8d90d4370196c88c5a89076d9fd094b67ee57c7f9ceabfb974c"
-
-[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "2f2051025788edb8f8b1095312a76feef2c5a999be6753fb335fb8fb8b77ef5c"
 metafile = true
@@ -21,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "dba3b233ae8f967a94f5a3a0db984cbb8f5e6322aed789a4cc26654377c781d3"
+hash = "f996947547f69eeda36f88b4d670cade34651c875e1b1ca39ea92a5fddad487c"
 metafile = true
 
 [[files]]
@@ -66,7 +62,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
+hash = "a5c3782d9813611207f3c3fa03389531d3728372c30a69ff8091f9e4158959e1"
 metafile = true
 
 [[files]]
@@ -91,12 +87,12 @@ metafile = true
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
-hash = "02d52352b7b1eff2eb5eaa151ad2638ac53897857b8caf89d89a05096eecd06c"
+hash = "a4619ab2531f2f912aa27ece24f5bcdbc6ad6ba19e860ef7d98f6c6fed187e28"
 metafile = true
 
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
-hash = "3ea87bda8400884cceb6ae96c604add1a2a553a9090fa97cdba4f9c27d334834"
+hash = "f86637ff277af15d143296099c11dbfa9cb7a317d9899279c4b8d9476c30d6b9"
 metafile = true
 
 [[files]]
